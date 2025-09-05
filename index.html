@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A clean, responsive, accessible portfolio website template." />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="Homepage">Your<span>Logo</span></a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button id="menuToggle" class="menu-toggle" aria-controls="navLinks" aria-expanded="false">
+          <span class="visually-hidden">Toggle navigation</span>
+          ☰
+        </button>
+        <ul id="navLinks" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+              <span aria-hidden="true">🌗</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Hi, I’m <span class="accent">Anu</span>.</h1>
+        <p class="lead">I build fast, accessible web experiences. Here’s a quick look at my work and how to contact me.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/profile-placeholder.svg" width="320" height="320" alt="Portrait illustration of Your Name" />
+        <figcaption class="visually-hidden">Profile avatar</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I’m a frontend developer who focuses on accessibility, performance, and clean design. I enjoy turning complex problems into simple, beautiful interfaces.</p>
+      <div class="skills">
+        <h3>Skills</h3>
+        <ul class="pill-list">
+          <li>HTML5</li>
+          <li>CSS3 / Tailwind / Sass</li>
+          <li>JavaScript / TypeScript</li>
+          <li>React / Next.js</li>
+          <li>Accessibility (WCAG)</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <div class="projects-grid">
+        <article class="card">
+          <img src="assets/project-1.svg" alt="Screenshot placeholder of Project One" width="640" height="360" />
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>A web application that includes fun games and practice quizzes to help users learn about different vegetables and healthy eating habits.</p>
+              <a class="btn small" href="#" aria-label="Open live demo of Project One">Live Demo</a>
+              <a class="btn small" href="#" aria-label="Open GitHub repository for Project One">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/project-2.svg" alt="Screenshot placeholder of Project Two" width="640" height="360" />
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>A personal blog website built with HTML, CSS, and JavaScript where I share articles about coding, technology trends, and study tips.</p>
+    <div class="card-actions">
+            <div class="card-actions">
+              <a class="btn small" href="#" aria-label="Open live demo of Project Two">Live Demo</a>
+              <a class="btn small" href="#" aria-label="Open GitHub repository for Project Two">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/project-3.svg" alt="Screenshot placeholder of Project Three" width="640" height="360" />
+          <div class="card-body">
+            <h3>Project Three</h3>
+            <p>A responsive portfolio website showcasing my skills, projects, and contact details. It is designed to work smoothly across desktops, tablets, and mobile devices.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#" aria-label="Open live demo of Project Three">Live Demo</a>
+              <a class="btn small" href="#" aria-label="Open GitHub repository for Project Three">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Have a project in mind or just want to say hi? Send a message:</p>
+
+      <form id="contactForm" novalidate aria-describedby="formMessage">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" />
+          <small class="error" id="nameError" aria-live="polite"></small>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-required="true" />
+          <small class="error" id="emailError" aria-live="polite"></small>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+          <small class="error" id="messageError" aria-live="polite"></small>
+        </div>
+        <button class="btn primary" type="submit">Send</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+      <ul class="socials" aria-label="Social links">
+        <li><a href="#" title="GitHub profile">GitHub</a></li>
+        <li><a href="#" title="LinkedIn profile">LinkedIn</a></li>
+        <li><a href="mailto:you@example.com" title="Email me">Email</a></li>
+      </ul>
+    </div>
+    <noscript><p class="container">JavaScript is disabled. Some interactive features may not work.</p></noscript>
+  </footer>
+</body>
+</html>
